@@ -227,6 +227,7 @@ footer { color: var(--muted); font-size: 0.85rem; }
     <section id="news">
       <h2>News</h2>
       <ul class="list">
+        <li><span class="when">Dec 2026</span><p class="what">Posted our first-author preprint on GACE, a conditional flow matching model for heterogeneous catalyst design, on <a href="https://arxiv.org/abs/2612.27756">arXiv</a></p></li>
         <li><span class="when">Dec 2026</span><p class="what">Updated our agentic transition state search preprint, now ATLAS (previously TSAgent), on <a href="https://arxiv.org/abs/2605.14154">arXiv</a></p></li>
         <li><span class="when">2026</span><p class="what">Presented our pKa and O–H stretching frequency work at the AIChE Annual Meeting in Minneapolis</p></li>
         <li><span class="when">2026</span><p class="what">Nominated speaker at the Michigan Catalysis Society Fall Forum, where I talked about generative modeling in heterogeneous catalysis</p></li>
@@ -237,6 +238,12 @@ footer { color: var(--muted); font-size: 0.85rem; }
 
     <section id="preprints">
       <h2>Preprints</h2>
+      <article class="pub">
+        <div class="meta"><span class="venue">arXiv:2612.27756</span><span>2026</span><span>First author</span></div>
+        <h3><a href="https://arxiv.org/abs/2612.27756">A conditional flow matching model for heterogeneous catalyst design</a></h3>
+        <p class="authors"><b>D. M. Sweeney</b>, W. Yao, V. Madhavan, Y. Wang, B. R. Goldsmith</p>
+        <p>Finding stable catalysts with the right adsorbate–surface interactions means searching a huge chemical design space. GACE (Generative Adsorbate–Catalyst Engineer) is a conditional flow matching model that generates adsorbate–catalyst structures with target binding energies. Trained on 460,000 adsorbate–catalyst pairs, it uses a transformer with adsorbate–catalyst cross-attention to generate structures quickly, with state-of-the-art validity, uniqueness, and novelty. In a discovery pipeline, GACE proposes 109 metastable and theoretically active Pd and Pt alloys for the hydrogen evolution reaction, including platinum and less-studied trimetallic alloys with reduced precious metal loading. For electrocatalytic nitrate reduction, an inpainting algorithm steers generation toward relevant elements, and GACE proposes 362 metastable and active candidates.</p>
+      </article>
       <article class="pub">
         <div class="meta"><span class="venue">arXiv:2605.14154</span><span>2026</span></div>
         <h3><a href="https://arxiv.org/abs/2605.14154">ATLAS: Autonomous Transition-state Localization via Agentic Simulation</a></h3>
